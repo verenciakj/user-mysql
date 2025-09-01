@@ -30,7 +30,7 @@
     </style>
 </head>
 <body>
-    <h1 style="text-align:center;">Daftar Buku Perpustakaan</h1>
+    <h1 style="text-align:center;">Daftar User</h1>
     <table>
         <tr>
             <th>ID</th>
@@ -71,4 +71,5 @@
     <div style="text-align:center;">
         <a href="add_user.php">Tambah User Baru</a>
 </body>
+
 </html>
